@@ -632,7 +632,7 @@ function exportOrders(orders) {
         <div v-if="editor.type === 'workspace'" class="editor-body">
           <p class="workspace-copy">Export your orders as CSV from Overview or Orders.</p>
           <div v-if="hasSamples" class="notice">
-            <strong>Sample records</strong>
+            <strong>Sample recorded</strong>
             <p>Remove sample orders and unused sample products and customers. Records you add or edit will be kept.</p>
             <button v-if="!confirming" type="button" class="button secondary" @click="confirming = true">Remove sample data</button>
             <button v-else type="button" class="button danger" @click="removeSamples">Confirm removal</button>
