@@ -615,7 +615,7 @@ function exportOrders(orders) {
           <div v-else class="empty-state"><span class="empty-icon"><Icon name="customers" :size="24" /></span>
             <strong>No customers to show</strong><p>Try another search or add a customer.</p></div>
         </section>
-        <footer class="main-footer"><span>Salesdesk</span><span>All amounts in USD</span></footer>
+        <footer class="main-footer"><span>Salesdesk</span><span>All amounts in KHR</span></footer>
       </main>
     </div>
 
