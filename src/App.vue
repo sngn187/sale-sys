@@ -178,7 +178,7 @@ function syncWorkspace(event) {
     workspace.value = loadWorkspace()
     storageError.value = ''
   } catch {
-    storageError.value = 'Salesdesk couldn’t read changes from browser storage.'
+    storageError.value = 'Salesdesk read changes from browser storage.'
   }
 }
 
