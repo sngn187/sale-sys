@@ -211,7 +211,7 @@ function commit(update) {
   try {
     localStorage.setItem(storageKey, JSON.stringify(updated))
   } catch {
-    throw new Error('Browser storage couldn’t save these changes. Free some space or check your browser settings.')
+    throw new Error(' storage couldn’t save these changes. Free some space or check your browser settings.')
   }
   workspace.value = updated
   storageError.value = ''
