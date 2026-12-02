@@ -468,7 +468,7 @@ function exportOrders(orders) {
 
         <template v-if="view === 'overview'">
           <div class="section-heading">
-            <div><h2>Performance</h2><p>{{ displayDate(rangeStart) }} – {{ displayDate(today, true) }}</p></div>
+            <div><h2>gg</h2><p>{{ displayDate(rangeStart) }} – {{ displayDate(today, true) }}</p></div>
             <label class="select-control">
               <Icon name="calendar" :size="17" />
               <select v-model="range" aria-label="Performance date range">
