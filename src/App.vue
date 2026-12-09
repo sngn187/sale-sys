@@ -356,7 +356,7 @@ function deleteRecord() {
         throw new Error('This product appears in an order. Remove the product from that order before deleting it.')
       }
       if (type === 'customer' && data.orders.some((order) => order.customerId === record.id)) {
-        throw new Error('This customer has orders. Reassign or delete those orders before deleting the customer.')
+        throw new Error('This customer has order. Reassign or delete those orders before deleting the customer.')
       }
       return {
         ...data,
